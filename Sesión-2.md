@@ -19,5 +19,5 @@ Acuerdos adoptados:
 
 Acuerdos anteriores:
 
--Revisar las tecnologías a emplear para el proyecto (revisadas por todos los miembros).
+ - Revisar las tecnologías a emplear para el proyecto (revisadas por todos los miembros).
 
