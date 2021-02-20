@@ -8,6 +8,12 @@ Varias entradas de esta Wiki están nombradas con un formato tipo "[\<ASUNTO\>] 
 
  · NOMBRE -> Especifica el tema sobre el que versa el contenido de la entrada. Por ejemplo, "Sesión 1" contendrá un resumen de las actividades tratadas en la primera sesión de laboratorio, mientras que "Docker" mostrará información referente a la tecnología Docker.
 
+### Etiquetas de asunto
+
+ ◊ [Acta Clase] -- Páginas con un resumen de las actividades realizadas a lo largo de un laboratorio de prácticas.
+ ◊ [Información] -- Páginas con información acerca de un tema de interés para la asignatura, de índole variada. 
+ ◊ [Reunión Equipo] -- Páginas con un resumen de las actividades realizadas durante una reunión de varios miembros del equipo, fuera del periodo de laboratorio. 
+
 ## Equipo de trabajo
 Los miembros participantes en el desarrollo de "radarin_es3a" son los siguientes:
 
