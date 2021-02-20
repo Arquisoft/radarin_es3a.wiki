@@ -11,7 +11,9 @@ Varias entradas de esta Wiki están nombradas con un formato tipo "[\<ASUNTO\>] 
 ### Etiquetas de asunto
 
  ◊ [Acta Clase] -- Páginas con un resumen de las actividades realizadas a lo largo de un laboratorio de prácticas.
+
  ◊ [Información] -- Páginas con información acerca de un tema de interés para la asignatura, de índole variada. 
+
  ◊ [Reunión Equipo] -- Páginas con un resumen de las actividades realizadas durante una reunión de varios miembros del equipo, fuera del periodo de laboratorio. 
 
 ## Equipo de trabajo
