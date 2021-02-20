@@ -12,3 +12,5 @@ Para la sesión 4 de laboratorio de la asignatura, se espera tener completada en
  · [Juan Mencía Menéndez (UO264197)](https://github.com/Arquisoft/radarin_es3a/issues/9) --- [GitHub: uo264197](https://github.com/uo264197)
 
  · [Raúl Mínguez Rodríguez (UO252192)](https://github.com/Arquisoft/radarin_es3a/issues/10) --- [GitHub: Error404UsernameNotFound](https://github.com/Error404UsernameNotFound)
+
+· [Luis Martínez Moreno (UO258273)](https://github.com/Arquisoft/radarin_es3a/issues/11) --- [GitHub: uo258273](https://github.com/UO258273)
