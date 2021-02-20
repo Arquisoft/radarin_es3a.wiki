@@ -21,3 +21,7 @@ Los miembros participantes en el desarrollo de "radarin_es3a" son los siguientes
 
  - Raúl Mínguez Rodríguez (UO252192) --- GitHub: [Error404UsernameNotFound](https://github.com/Error404UsernameNotFound)
  - Juan Mencía Menéndez (UO264197) --- GitHub: [uo264197](https://github.com/uo264197)
+ - Pablo Díaz Rubio (UO271245) --- GitHub: [UO271245](https://github.com/UO271245)
+ - Luis Martínez Moreno (UO258273) --- GitHub: [UO258273](https://github.com/UO258273)
+ - Thalía Cuetos Fernández (UO264545) --- GitHub: [UO264545](https://github.com/UO264545)
+ - Adolfo Rodríguez Sánchez (UO271620) --- GitHub: [uo271620](https://github.com/uo271620)
