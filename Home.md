@@ -7,3 +7,9 @@ Varias entradas de esta Wiki están nombradas con un formato tipo "[\<ASUNTO\>] 
  · ASUNTO -> Indica el tipo de la entrada, representando la temática general de la misma. Por ejemplo, "[Clase]" contendrá indicaciones acerca de actividades realizadas durante las horas de laboratorio, mientras que "[Información]" mostrará explicaciones sobre términos buscados por los miembros del equipo.
 
  · NOMBRE -> Especifica el tema sobre el que versa el contenido de la entrada. Por ejemplo, "Sesión 1" contendrá un resumen de las actividades tratadas en la primera sesión de laboratorio, mientras que "Docker" mostrará información referente a la tecnología Docker.
+
+## Equipo de trabajo
+Los miembros participantes en el desarrollo de "radarin_es3a" son los siguientes:
+
+ - Raúl Mínguez Rodríguez (UO252192) --- GitHub: [Error404UsernameNotFound](https://github.com/Error404UsernameNotFound)
+ - Juan Mencía Menéndez (UO264197) --- GitHub: [uo264197](https://github.com/uo264197)
