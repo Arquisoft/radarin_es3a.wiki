@@ -18,3 +18,5 @@ Para la sesión 4 de laboratorio de la asignatura, se espera tener completada en
  · [Adolfo Rodríguez Sánchez (UO271620)](https://github.com/Arquisoft/radarin_es3a/issues/12) --- [GitHub: uo271620](https://github.com/uo271620)
 
  · [Pablo Díaz Rubio (UO271245)](https://github.com/Arquisoft/radarin_es3a/issues/13) --- [GitHub: UO271245](https://github.com/UO271245)
+
+ · [Thalía Cuetos Fernández (UO264545)](https://github.com/Arquisoft/radarin_es3a/issues/14) --- [GitHub: UO264545](https://github.com/UO264545)
