@@ -11,12 +11,12 @@ Participantes:
 
 Acuerdos adoptados:
 
-   Pensar y crear issues
+   · Pensar y crear issues
 
 
 Acuerdos anteriores:
 
-       Cada miembro del grupo debería crear un POD de usuario.
+   · Cada miembro del grupo debería crear un POD de usuario.
 
    Completar la documentación:
 
