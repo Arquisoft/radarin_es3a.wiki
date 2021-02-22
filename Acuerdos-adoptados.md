@@ -15,3 +15,6 @@ Se comenta la posibilidad de mantener un servidor para la aplicación web donde 
 
  ##  Trabajo con GitHub e issues
 Se acuerda la creación de un mayor número de issues, reflejando un espectro mayor de actividades llevadas a cabo y pendientes de hacer, con el fin de tener una mejor trazabilidad del trabajo realizado. 
+
+ ##  Manejo de ramas en Git
+Se acuerda no tocar la rama "master" hasta que todo el equipo se haya reunido, y acordado hacerlo bajo revisión. Se trabajará principalmente en la rama "develop", empleando subramas para los cambios que cada miembro del equipo necesite incluir.
