@@ -13,6 +13,9 @@ Acuerdos adoptados:
 
    · Pensar y crear issues
 
+   · Empezar el proyecto, pero eso es secundario
+
+
 
 Acuerdos anteriores:
 
