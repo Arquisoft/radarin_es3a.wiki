@@ -1,10 +1,15 @@
 # Participantes
 
 Pablo Díaz Rubio
+
 Luis Martínez Moreno
+
 Thalía Cuetos Fernández
+
 Juan Mencía Menéndez
+
 Adolfo Rodríguez Sánchez
+
 Raúl Mínguez Rodríguez
 
 # Avances
@@ -65,9 +70,9 @@ La geolocalización incluye el empleo de marcas con diferentes formas, que permi
 # Referencias
 Se han revisado en profundidad los siguientes enlaces:
 
- · [https://docs.inrupt.com/developer-tools/javascript/react-sdk/](https://docs.inrupt.com/developer-tools/javascript/react-sdk/)
- · [https://github.com/solid/userguide#pod-functionality](https://github.com/solid/userguide#pod-functionality)
- · [https://github.com/solid/react-components](https://github.com/solid/react-components)
- · [https://docs.mongodb.com/guides/server/read/](https://docs.mongodb.com/guides/server/read/)
+ * [https://docs.inrupt.com/developer-tools/javascript/react-sdk/](https://docs.inrupt.com/developer-tools/javascript/react-sdk/)
+ * [https://github.com/solid/userguide#pod-functionality](https://github.com/solid/userguide#pod-functionality)
+ * [https://github.com/solid/react-components](https://github.com/solid/react-components)
+ * [https://docs.mongodb.com/guides/server/read/](https://docs.mongodb.com/guides/server/read/)
 
- · [Aplicación de ejemplo para conectarse con Pods](https://notepod.vincenttunru.com/)
+ * [Aplicación de ejemplo para conectarse con Pods](https://notepod.vincenttunru.com/)
