@@ -5,3 +5,5 @@ Se debe usar el WebID con el formato: https://error404usernamenotfound.inrupt.ne
 ## Información almacenada y rendimiento
 
 Inicio de aplicación -> Recuperación de datos de los Pods de la lista de amigos -> Almacenamiento temporal en base de datos -> A cierre de la aplicación, reenvío a los Pods
+
+## Comprobación de inactividad
