@@ -2,9 +2,7 @@
 
 Se ha de acceder a la sección de edición del perfil del propio Pod:
 
-![Prueba]<a href="https://gyazo.com/32d9cbc82d66e8e5652ce01eb7223f0e"><img src="https://i.gyazo.com/32d9cbc82d66e8e5652ce01eb7223f0e.png" alt="Image from Gyazo" width="547"/></a>
-
-![Menú superior derecho -> Edit your profile -> Edit your profile](https://gyazo.com/32d9cbc82d66e8e5652ce01eb7223f0e)
+![Menú superior derecho -> Edit your profile -> Edit your profile](<a href="https://gyazo.com/32d9cbc82d66e8e5652ce01eb7223f0e"><img src="https://i.gyazo.com/32d9cbc82d66e8e5652ce01eb7223f0e.png" alt="Image from Gyazo" width="547"/></a>)
 
 En la sección "Solid ID" se ha de escribir el WebID del amigo al que se quiere agregar, una vez pulsado el símbolo "+":
 
