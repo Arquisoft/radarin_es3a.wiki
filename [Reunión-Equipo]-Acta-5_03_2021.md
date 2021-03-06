@@ -25,11 +25,11 @@ Raúl Mínguez Rodríguez
 ## División del trabajo
 El equipo se dividió en grupos de dos los cuales tienen diferentes objetivos:
 
-*Geolocalización y todo lo relacionado con ella(mostrar mapa, marcadores,...)
+### Geolocalización y todo lo relacionado con ella(mostrar mapa, marcadores,...)
 (https://github.com/Arquisoft/radarin_es3a/issues/52).
 
-*Investigación y trabajo con los PODs de usuario.
+### Investigación y trabajo con los PODs de usuario.
 (https://github.com/Arquisoft/radarin_es3a/issues/53).
 
-*Investigación y trabajo con base de datos elegida.
+### Investigación y trabajo con base de datos elegida.
 (https://github.com/Arquisoft/radarin_es3a/issues/54).
