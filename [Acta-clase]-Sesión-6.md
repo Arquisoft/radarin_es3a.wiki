@@ -18,12 +18,6 @@ Thalía Cuetos Fernández
 
 Merge en la aplicación de la aplicación de prueba
 
-# Debates abiertos
-
-* Utilizar la base de datos no relacional o utilizar una relacional con sql, en caso de utilizar la no relacional se usaría mongodb y habría que investigar en privado como utilizarla y poner en común lo aprendido.
-* Es viable actualizar la ubicación de los usuarios en los pods o es mejor utilizar un servidor.
-* Organizar al equipo para hacer una reunión antes de la siguiente clase.
-
 # Acuerdos adoptados
 
 * La geolocalización de los usuarios se guardará en mongodb, ya que así es más rápido.
