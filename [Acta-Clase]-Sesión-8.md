@@ -16,4 +16,4 @@ Thalía Cuetos Fernández
 
 # Acuerdos adoptados
 
-* Realizar pruebas [https://github.com/Arquisoft/radarin_es3a/issues/73]
+* [Realizar pruebas](https://github.com/Arquisoft/radarin_es3a/issues/73)
