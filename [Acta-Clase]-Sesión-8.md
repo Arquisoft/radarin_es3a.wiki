@@ -14,10 +14,6 @@ Raúl Mínguez Rodríguez
 
 Thalía Cuetos Fernández
 
-# Avances
+# Acuerdos adoptados
 
-*
-
-# Desglose issues
-
-* 
+* Realizar pruebas [https://github.com/Arquisoft/radarin_es3a/issues/73]
