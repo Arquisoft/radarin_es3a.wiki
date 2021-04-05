@@ -1,0 +1,34 @@
+# Participantes
+
+Pablo Díaz Rubio
+
+Luis Martínez Moreno
+
+Thalía Cuetos Fernández
+
+Juan Mencía Menéndez
+
+Adolfo Rodríguez Sánchez
+
+Raúl Mínguez Rodríguez
+
+# Avances
+
+ · Se ha debatido el origen de los errores de lanzamiento de la aplicación.
+
+ · Se ha logrado modificar los elementos buscados en los Pods de Solid, permitiendo almacenar la información necesaria para el proyecto.
+
+ · Se han establecido notificaciones por email.
+
+# Acuerdos adoptados
+
+## Notificaciones
+
+Se buscará mejorar el sistema de notificaciones, lanzando mensajes de aviso al margen de correos por email.
+
+## Pruebas
+
+Se mejorará la cobertura de código, cubriendo con tests más elementos de la aplicación.
+
+## Documentación de la wiki
+Se ha decidido incluir los 3 principales puntos en las actas de la wiki del proyecto.
