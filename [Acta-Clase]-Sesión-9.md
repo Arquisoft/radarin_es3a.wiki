@@ -33,6 +33,8 @@ Se ha decidido incluir los 3 principales puntos en las actas de la wiki del proy
 
 ## Búsqueda de amigos
 Se construirá una función para limitar el radio de búsqueda de la aplicación.
+[Issue 77](https://github.com/Arquisoft/radarin_es3a/issues/77)
 
 ## Aplicación móvil
 Se requiere construir una aplicación para móvil para el proyecto.
+[Issue 76](https://github.com/Arquisoft/radarin_es3a/issues/76)
