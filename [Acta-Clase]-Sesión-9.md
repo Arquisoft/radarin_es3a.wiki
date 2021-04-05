@@ -23,12 +23,16 @@ Raúl Mínguez Rodríguez
 # Acuerdos adoptados
 
 ## Notificaciones
-
 Se buscará mejorar el sistema de notificaciones, lanzando mensajes de aviso al margen de correos por email.
 
 ## Pruebas
-
 Se mejorará la cobertura de código, cubriendo con tests más elementos de la aplicación.
 
 ## Documentación de la wiki
 Se ha decidido incluir los 3 principales puntos en las actas de la wiki del proyecto.
+
+## Búsqueda de amigos
+Se construirá una función para limitar el radio de búsqueda de la aplicación.
+
+## Aplicación móvil
+Se requiere construir una aplicación para móvil para el proyecto.
