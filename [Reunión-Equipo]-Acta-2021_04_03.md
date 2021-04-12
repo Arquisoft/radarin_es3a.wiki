@@ -1,3 +1,17 @@
+# Participantes
+
+Pablo Díaz Rubio
+
+Luis Martínez Moreno
+
+Thalía Cuetos Fernández
+
+Juan Mencía Menéndez
+
+Adolfo Rodríguez Sánchez
+
+Raúl Mínguez Rodríguez
+
 # Acuerdos adoptados
 
 ## Base de datos y Pods
