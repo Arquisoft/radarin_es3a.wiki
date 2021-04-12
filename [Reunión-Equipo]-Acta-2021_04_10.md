@@ -1,5 +1,19 @@
-# Acuerdos adoptados
+# Participantes
 
+Pablo Díaz Rubio
+
+Luis Martínez Moreno
+
+Thalía Cuetos Fernández
+
+Juan Mencía Menéndez
+
+Adolfo Rodríguez Sánchez
+
+Raúl Mínguez Rodríguez
+
+
+# Acuerdos adoptados
 
 ## Solicitar ayuda a los profesores con el deploy del webapp
 Tras realizar los cambios sugeridos por los profesores, además de una exhaustiva búsqueda de como arreglar el error. Somos incapaces de realizar
