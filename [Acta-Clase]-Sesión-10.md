@@ -15,7 +15,7 @@ Raúl Mínguez Rodríguez
 # Avances
 
 Se ha continuado investigando cómo solucionar el problema con Heroku, actualizando su issue correspondiente con las novedades:
-[Issue 83]{https://github.com/Arquisoft/radarin_es3a/issues/83}
+[Issue 83](https://github.com/Arquisoft/radarin_es3a/issues/83)
 
 # Acuerdos adoptados
 
