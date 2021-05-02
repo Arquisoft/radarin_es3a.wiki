@@ -12,3 +12,4 @@ Una vez iniciada la sesión con una cuenta de usuario normal (es decir, que no t
  - About us: Aquí se puede ver el nombre de los colaboradores del equipo de desarrollo, junto con enlaces a sus respectivas cuentas de github y Pod.
  - Friends: Desde esta pestaña podrás ver los amigos que tengas registrados en tu cuenta de pod y que, además, estén registrados en la aplicación.
  - Log out: Este es el botón que te permitirá desconectar tu cuenta y volver a la pantalla inicial para poder volver a iniciar sesión.
+
