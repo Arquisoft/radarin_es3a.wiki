@@ -13,3 +13,7 @@ Una vez iniciada la sesión con una cuenta de usuario normal (es decir, que no t
  - Friends: Desde esta pestaña podrás ver los amigos que tengas registrados en tu cuenta de pod y que, además, estén registrados en la aplicación.
  - Log out: Este es el botón que te permitirá desconectar tu cuenta y volver a la pantalla inicial para poder volver a iniciar sesión.
 
+Si en vez de iniciar sesión como un usuario normal, lo hacemos como un usuario con permisos de admin, tendremos acceso a otras pestañas:
+ - Home: Es la misma que la del usuario normal.
+ - Admin: Desde esta pestaña puedes ver todos los usuarios registrados en la aplicación. Además, como admin podrás eliminar usuarios de la aplicación.
+ - Log out: Al igual que como pasaba con los usuarios normales, sirve para desconectar tu cuenta y poder iniciar sesión con otra.
