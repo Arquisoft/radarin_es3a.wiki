@@ -5,4 +5,6 @@ Para empezar a usar la aplicación web, primero hay que registrarse. Para ello, 
 
 Una vez iniciada la sesión con una cuenta de usuario normal (es decir, que no tiene permisos admin), aparecerán 4 botones en el navegador:
  - Home: Te llevará a la pantalla principal de la aplicación.
- - Map: Es la pestaña del mapa
+ - Map: Es la pestaña donde se muestra el mapa. Aquí podrás ver tu ubicación y la de tus amigos cercanos. La distancia máxima a la que pueden aparecer tus
+        amigos puede ser editada con el slider que hay justo encima del mapa. La distancia máxima a la que se puede detectar amigos es 100 km. Además, 
+        puedes
