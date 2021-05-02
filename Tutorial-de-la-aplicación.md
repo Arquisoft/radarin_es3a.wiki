@@ -1,0 +1,2 @@
+hola muy buenas a todos hoy vamos a ver cómo utilizar radarín para localizar a nuestros amigos.
+si estás utilizando la aplicación móvil, primero tienes que descargarla. yo no lo hago porque ya la tengo
